@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaishreebalajilic.netlify.app/sitemap.xml
