@@ -12,7 +12,7 @@ Open index.html in a modern browser. For local hosting, serve this folder with a
 HOW TO DEPLOY
 Upload the contents of this folder (not the outer ZIP) to your static hosting provider or deploy the folder to Netlify.
 The configured canonical URL and sitemap use:
-https://jaishreebalajilic.netlify.app/
+https://jaishreebalajilic.github.io/
 
 FUNCTIONAL FEATURES
 - Responsive desktop/mobile layout
