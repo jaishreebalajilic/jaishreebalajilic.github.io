@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://licpromotion16-sudo.github.io/jaishreebalajilic/sitemap.xml
+Sitemap: https://jaishreebalajilic.github.io/
